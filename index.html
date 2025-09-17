@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="منيو جو – قائمة طعام عصرية متجاوبة للهواتف." />
+    <title>منيو جو – قائمة الطعام</title>
+    <link rel="preload" href="assets/logo.svg" as="image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">تم تعطيل JavaScript. يتم عرض العناصر دون تفاعل.</div>
+    </noscript>
+
+    <header class="site-header" role="banner">
+      <div class="container header-bar">
+        <a class="brand" href="#" aria-label="MenuGo">
+          <!-- <img class="brand-logo" src="assets/logo.svg" alt="MenuGo logo" width="32" height="32" /> -->
+          <span class="brand-name">MenuGo</span>
+        </a>
+        <div class="header-actions"></div>
+      </div>
+      
+    </header>
+
+    <main id="main" class="container" role="main">
+      <section id="featuredGrid" class="featured-grid" aria-live="polite" aria-busy="true"></section>
+
+      <section class="lists-wrap">
+        <div class="list-section">
+          <h2 class="section-title">المشروبات</h2>
+          <div id="beveragesList" class="list"></div>
+        </div>
+        <div class="list-section">
+          <h2 class="section-title">الحلويات</h2>
+          <div id="dessertsList" class="list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> منيو جو · نسخة تجريبية قابلة للنشر.</small>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+

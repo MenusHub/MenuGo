@@ -1,0 +1,105 @@
+/*
+  MenuGo – Arabic RTL Layout
+  - Clean, minimal UI with accessible typography
+  - Featured grid + compact lists
+  - RTL by default via [dir="rtl"] on <html>
+*/
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --brand: #0ea5e9;
+  --brand-ink: #0369a1;
+  --border: #e2e8f0;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.06);
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, Tahoma, "Noto Naskh Arabic", "Cairo", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: linear-gradient(180deg, #fafdff 0%, var(--bg) 120%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: saturate(180%) blur(8px);
+  background: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.brand-logo { width: 44px; height: 44px; }
+.brand-name { font-weight: 800; letter-spacing: 0.2px; font-size: 22px; }
+
+.header-actions { display: flex; align-items: center; gap: 8px; }
+
+.hero { text-align: center; padding: 10px 0 14px; }
+.hero-subtitle { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: .6px; }
+.hero-title { margin: 4px 0 0; font-size: 36px; letter-spacing: 2px; font-weight: 800; }
+
+main.container { padding: 20px 16px 64px; }
+
+.featured-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+@media (min-width: 768px) { .featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.menu-item { display: grid; grid-template-columns: 1fr 120px; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px; }
+.menu-item-img { width: 120px; height: 120px; border-radius: 9999px; border: 1px solid var(--border); object-fit: cover; background: #f1f5f9; }
+.menu-item-content { display: grid; gap: 6px; }
+.menu-item-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.menu-item-title { margin: 0; font-weight: 700; font-size: 18px; }
+.menu-item-price { font-weight: 800; color: var(--brand-ink); }
+.menu-item-desc { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+.lists-wrap { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 28px; }
+@media (min-width: 960px) { .lists-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.section-title { margin: 0 0 10px; font-size: 18px; font-weight: 800; letter-spacing: .5px; }
+.list { display: grid; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px; }
+.list-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px dashed var(--border); padding: 6px 0; }
+.list-row:last-child { border-bottom: 0; }
+.list-name { color: var(--text); }
+.list-price { font-weight: 700; color: var(--brand-ink); }
+
+.site-footer { border-top: 1px solid var(--border); background: var(--surface); }
+.footer-inner { padding: 24px 0; color: var(--muted); font-size: 13px; text-align: center; }
+
+.noscript { padding: 12px; text-align: center; background: #fff3cd; color: #7a5b00; border-bottom: 1px solid #facc15; }
+
+/* RTL adjustments */
+[dir="rtl"] body { direction: rtl; }
+
+/* Motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+
